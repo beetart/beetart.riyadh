@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة بيت ارت للمقاولات والديكورات - الرياض</title>
+    
+    <!-- استيراد خط كاهير للتصميم العربي -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #111b21, #202c33);
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 4px solid #c59b27;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #d1d5db;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .offer-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            margin-bottom: 30px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .badge {
+            background-color: #fee2e2;
+            color: #991b1b;
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .offer-card h2 {
+            font-size: 1.8rem;
+            color: #1f2937;
+            margin-bottom: 15px;
+        }
+
+        .offer-card p {
+            font-size: 1.1rem;
+            color: #4b5563;
+            margin-bottom: 25px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+            text-align: right;
+        }
+
+        .feature-item {
+            background: #f3f4f6;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #374151;
+            border-right: 4px solid #c59b27;
+        }
+
+        .cta-container {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            flex: 1;
+            min-width: 220px;
+            padding: 15px 25px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1EBE5D;
+            transform: translateY(-2px);
+        }
+
+        .btn-call {
+            background-color: #0284c7;
+            color: white;
+        }
+
+        .btn-call:hover {
+            background-color: #0369a1;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #6b7280;
+            font-size: 0.9rem;
+            border-top: 1px solid #e5e7eb;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.7rem;
+            }
+            .cta-container {
+                flex-direction: column;
+            }
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>شركة بيت ارت للمقاولات والديكورات</h1>
+        <p>نبتكر لك تفاصيل الجمال والراحة لمنزلك في الرياض</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="offer-card">
+            <span class="badge">🔥 خصم حصري لفترة محدودة</span>
+            <h2>خصم 30% على كافة أعمال الديكور والمقاولات</h2>
+            <p>العرض ساري حصرياً لأول <strong>20 عميلاً</strong> فقط، بادر بحجز نسختك الآن واستفيد من الأسعار الخاصة وتنفيذ بأعلى معايير الجودة.</p>
+
+            <div class="features">
+                <div class="feature-item">✔ تشطيبات راقية ومتميزة</div>
+                <div class="feature-item">✔ ديكورات عصرية حديثة</div>
+                <div class="feature-item">✔ التزام تام بالمواعيد</div>
+                <div class="feature-item">✔ استشارات هندسية متكاملة</div>
+            </div>
+
+            <!-- أزرار الاتصال والواتساب -->
+            <div class="cta-container">
+                <a href="https://wa.me/966549699045" class="btn btn-whatsapp">
+                    تواصل عبر واتساب
+                </a>
+                <a href="tel:+966549699045" class="btn btn-call">
+                    اتصل بنا مباشرة
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © شركة بيت ارت 2026</p>
+    </footer>
+
+</body>
+</html>
